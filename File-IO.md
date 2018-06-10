@@ -1,5 +1,5 @@
 # Background
-File  I/O is provided as wrappers of C FILE I/O functions.
+File  I/O is provided as class wrappers of C FILE I/O functions.
 
 # FileReader
 `FileReader` exposes read-only methods:
