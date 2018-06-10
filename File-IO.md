@@ -16,3 +16,14 @@ File  I/O is provided as wrappers of C FILE I/O functions.
 Shared methods between FileReader and FileWriter
 * `rewind()`: Rewinds to the beginning of the file.
 * `close()`: Closes the file. (Also called on deconstruction.)
+***
+# Example:
+    import io
+    
+    fw = io.FileWriter('test.out', False, False)
+    fw.write('Hello')
+    fw.close()
+    fr = io.FileReader('test.out', False)
+    io.println(fr.readlines())
+# Output:
+    Hello
