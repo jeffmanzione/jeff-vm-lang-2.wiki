@@ -2,10 +2,10 @@
 File  I/O is provided as class wrappers of C FILE I/O functions.
 
 # Basic IO Functions
-* `fprint(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments.
-* `fprintln(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments. Appends '\n'.
-* `print(args...)`: Prints the `args` to `stdout`. Calls `to_s()` on the arguments.
-* `println(args...)`: Prints the `args` to `stdout`. Calls `to_s()` on the arguments. Appends '\n'.
+* `io.fprint(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments.
+* `io.fprintln(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments. Appends '\n'.
+* `io.print(args...)`: Prints the `args` to `stdout`. Calls `to_s()` on the arguments.
+* `io.println(args...)`: Prints the `args` to `stdout`. Calls `to_s()` on the arguments. Appends '\n'.
 
 # FileReader
 `FileReader` exposes read-only methods:
