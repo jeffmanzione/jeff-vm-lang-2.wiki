@@ -1,5 +1,5 @@
 # Description
-A toy Virtual Machine with a high-order language compiler to virtual instructions.
+A toy Virtual Machine with a high-order language compiler.
 
 Successor to [jeff-vm-lang](https://github.com/jeffreymanzione/jeff-vm-lang).
 
