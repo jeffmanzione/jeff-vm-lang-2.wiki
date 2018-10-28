@@ -24,7 +24,7 @@ Shared methods between FileReader and FileWriter
     fw.write('Hello')
     fw.close()
     fr = io.FileReader('test.out', False)
-    io.println(fr.readlines())
+    io.println(fr.getlines())
 # Output:
     Hello
 ***
