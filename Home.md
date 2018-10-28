@@ -3,7 +3,7 @@ A toy Virtual Machine with a high-order language compiler.
 
 Successor to [jeff-vm-lang](https://github.com/jeffreymanzione/jeff-vm-lang).
 
-Influenced by: Java, JavaScript, Python, Ruby
+Influenced by: _Java_, JavaScript, Python, Ruby
 
 # Example source
     ; hello.jl
