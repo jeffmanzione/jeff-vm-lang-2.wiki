@@ -1,7 +1,7 @@
 # Background
 File  I/O is provided as class wrappers of C FILE I/O functions.
 
-# Basic IO Functions
+# Print Functions
 * `io.fprint(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments.
 * `io.fprintln(file, args...)`: Prints the `args` to `file`. Calls `to_s()` on the arguments. Appends '\n'.
 * `io.print(args...)`: Prints the `args` to `stdout`. Calls `to_s()` on the arguments.
