@@ -26,7 +26,7 @@
         }
         entries = self.table[pos]
         for i=0, i<entries.len, i=i+1 {
-          if eq(k, entries[i][0]) {
+          if k == entries[i][0] {
             old_v = entries[i][1]
             entries[i] = (k,v)
             return old_v
