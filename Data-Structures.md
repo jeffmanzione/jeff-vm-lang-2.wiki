@@ -8,3 +8,53 @@
 * `__in__(k)`: Returns `True` if `k` is in the `Map`, `False` otherwise.
 * `iter()`: Returns an iterator of (key, value) pairs in the `Map`.
 ### Implementation
+    class Map {
+      def new(sz) {
+        self.sz = sz
+        self.table = []
+        self.table[self.sz] = None ; Only perform resize once.
+        self.keys = []
+      }
+      def __set__(k, v) {
+        hval = hash(k)
+        if hval < 0 hval = -hval
+        pos = hval % self.sz
+        if ~self.table[pos] {
+          self.table[pos] = [(k,v)]
+          self.keys.append(k)
+          return None
+        }
+        entries = self.table[pos]
+        for i=0, i<entries.len, i=i+1 {
+          if eq(k, entries[i][0]) {
+            old_v = entries[i][1]
+            entries[i] = (k,v)
+            return old_v
+          }
+        }
+        entries.append((k,v))
+        self.keys.append(k)
+        return None
+      }
+      def __index__(k) {
+        hval = hash(k)
+        pos = hval % self.sz
+        if ~self.table[pos] {
+          return None
+        }
+        entries = self.table[pos]
+        for i=0, i<entries.len, i=i+1 {
+          if eq(k, entries[i][0]) {
+            return entries[i][1]
+          }
+        }
+        return None
+      }
+      def __in__(k) {
+        self.__index__(k) != None
+      }
+      
+      def iter() {
+        KVIterator(self.keys.iter(), self)
+      }
+    }
