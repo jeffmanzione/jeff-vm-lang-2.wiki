@@ -8,7 +8,7 @@ Influenced by: _Java_, _JavaScript_, _Python_, _Ruby_
 # Example source
     ; hello.jl
     ;
-    ; Created on: 201/03/21
+    ; Created on: 2018/03/21
     ; Author: Jeff (jeffreymanzione@gmail.com)
     
     import io
