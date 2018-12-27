@@ -71,7 +71,7 @@
         self.__index__(k) != None
       }
       
-      def iter() {
+      def iter() const {
         KVIterator(self.keys.iter(), self)
       }
     }
