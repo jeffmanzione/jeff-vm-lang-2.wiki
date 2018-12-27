@@ -32,7 +32,7 @@
         self.table[self.sz] = None ; Only perform resize once.
         self.keys = []
       }
-      def __set__(k, v) {
+      def __set__(const k, const v) {
         hval = hash(k)
         if hval < 0 hval = -hval
         pos = hval % self.sz
@@ -53,7 +53,7 @@
         self.keys.append(k)
         return None
       }
-      def __index__(k) {
+      def __index__(const k) {
         hval = hash(k)
         pos = hval % self.sz
         if ~self.table[pos] {
@@ -67,7 +67,7 @@
         }
         return None
       }
-      def __in__(k) {
+      def __in__(const k) {
         self.__index__(k) != None
       }
       
