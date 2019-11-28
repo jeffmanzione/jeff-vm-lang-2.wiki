@@ -11,3 +11,27 @@ The sync module provides a few useful classes:
 It also provides some utility functions:
 * `sleep(duration_ms)`: Sleeps the current thread for `duration_ms` milliseconds.
 * `num_cpus()`: Returns the estimated number of processors of the machine. 
+
+## Thread
+Methods:
+* `Thread(fn, args)`: A constructor which takes an input function and arguments.
+* `start()`: Starts asynchronous execution of the provided function and returns immediately.
+* `wait(wait_duration_ms)`: Blocks until the thread's async task is completed.
+* `get_result(wait_duration_ms)`: Blocks until the thread`s async task is completed and returns the result.
+
+Example:
+```
+import io
+import sync
+
+list = [1,2,3,4,5]
+t = sync.Thread(@(list) {list.collect(@(x,y) x+y)}, list).start()
+doSomething()
+sum = t.get_result(sync.INFINITE)
+io.println(sum)
+```
+
+Output:
+```
+15
+```
