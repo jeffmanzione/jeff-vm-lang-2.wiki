@@ -26,7 +26,7 @@ import sync
 
 list = [1,2,3,4,5]
 t = sync.Thread(list -> list.collect((x,y) -> x+y), list).start()
-doSomething()
+do_something()
 sum = t.get_result(sync.INFINITE)
 io.println(sum)
 ```
