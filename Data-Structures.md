@@ -9,7 +9,7 @@
 * `iter()`: Returns an iterator of (key, value) pairs in the `Map`.
 ### Example
 #### Program
-    map = struct.Map(31)
+    map = struct.Map()
     
     map['cat'] = 123
     map['in'] = 234
