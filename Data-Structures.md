@@ -18,7 +18,7 @@
       'the': 345,
       'hat': 456
     }
-    map.each((k,v) -> io.println(k,v))
+    map.each(io.println)
 
 #### Output
     (cat,123)
