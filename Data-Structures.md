@@ -9,16 +9,17 @@
 * `iter()`: Returns an iterator of (key, value) pairs in the `Map`.
 ### Example
 #### Program
-    map = struct.Map()
+    import io
+    import struct
     
-    map['cat'] = 123
-    map['in'] = 234
-    map['the'] = 345
-    map['hat'] = 456
-    
-    for k,v in map {
-      io.println(k,v)
+    map = {
+      'cat': 123,
+      'in':  234,
+      'the': 345,
+      'hat': 456
     }
+    map.each((k,v) -> io.println(k,v))
+
 #### Output
     (cat,123)
     (in,234)
