@@ -14,10 +14,10 @@ It also provides some utility functions:
 
 ## Thread
 Methods:
-* `Thread(fn, args)`: A constructor which takes an input function and arguments.
+* `Thread(fn, args=None)`: A constructor which takes an input function and arguments.
 * `start()`: Starts asynchronous execution of the provided function and returns immediately.
-* `wait(wait_duration_ms)`: Blocks until the thread's async task is completed.
-* `get_result(wait_duration_ms)`: Blocks until the thread`s async task is completed and returns the result.
+* `wait(wait_duration_ms=INFINITE)`: Blocks until the thread's async task is completed.
+* `get(wait_duration_ms=INFINITE)`: Blocks until the thread`s async task is completed and returns the result.
 
 Example:
 ```
