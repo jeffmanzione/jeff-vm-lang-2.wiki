@@ -6,7 +6,7 @@ The sync module provides a few useful classes:
 * `AtomicInt`: Like a regular Int except it is immune to data races.
 * `Thread`: Executes function provided as argument in a separate thread and does not block the calling thread.
 * `Future`: Represents the result of an asynchronous computation.
-* `ThreadPoolExecutor`: Manages a preallocated pool of threads and accepts asynchronous units of computation for execution.
+* `ThreadPool`: Manages a preallocated pool of threads and accepts asynchronous units of computation for execution.
 
 It also provides some utility functions:
 * `sleep(duration_ms)`: Sleeps the current thread for `duration_ms` milliseconds.
