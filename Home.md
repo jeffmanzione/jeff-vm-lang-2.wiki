@@ -15,8 +15,7 @@ Influenced by: _Java_, _JavaScript_, _Python_, _Ruby_
     
     io.println('Hello, world!')
 # Example instructions
-    rmdl  io
-    mdst  io
+    lmdl  io
     push  io
     res   'Hello, world!'
     call  println
